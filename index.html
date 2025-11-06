@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعة البلقاء التطبيقية - الصفحة الرئيسية</title>
+    <style>
+        /* تنسيق عام للصفحة */
+        body {
+            /* 1. خلفية صورة شعار الجامعة */
+            background-image: url('https://www.bau.edu.jo/sites/default/files/logo_0_0.png');
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-attachment: fixed;
+            background-size: 40%; /* جعل الشعار كبيراً لكنه يغطي الخلفية */
+            background-color: rgba(245, 245, 245, 0.85); /* لون خلفية شبه شفاف فوق الشعار */
+
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* حاوية المحتوى الرئيسية */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            direction: rtl;
+        }
+
+        /* تنسيق العنوان الرئيسي */
+        h1 {
+            color: #003366; /* لون أزرق داكن يتناسب مع هوية الجامعة */
+            border-bottom: 3px solid #f0ad4e; /* خط سفلي بلون ذهبي */
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* تنسيق القائمة المرتبة */
+        ol {
+            text-align: right;
+            font-size: 1.2em;
+            line-height: 2;
+            color: #333;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* تنسيق الروابط */
+        .links-section {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+
+        .links-section p {
+            margin: 15px 0;
+            font-size: 1.1em;
+        }
+
+        a {
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #f0ad4e; /* تغيير اللون عند تمرير الفأرة */
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>مرحباً بكم في جامعة البلقاء التطبيقية</h1>
+        <p>مؤسسة أكاديمية رائدة في الأردن، تتميز بتقديم تعليم تطبيقي متطور يساهم في إعداد كوادر مؤهلة قادرة على مواكبة متطلبات سوق العمل.</p>
+        
+        <h2>كليات الجامعة</h2>
+        <!-- 2. قائمة مرتبة بخمس كليات -->
+        <ol>
+            <li>كلية الهندسة التكنولوجية</li>
+            <li>كلية تكنولوجيا المعلومات</li>
+            <li>كلية العلوم والتكنولوجيا الحيوية</li>
+            <li>كلية إدارة الأعمال والمالية</li>
+            <li>كلية الزراعة التكنولوجية</li>
+        </ol>
+
+        <div class="links-section">
+            <h2>روابط هامة</h2>
+            
+            <!-- 3. رابط إلى موقع الجامعة -->
+            <p><a href="https://www.bau.edu.jo" target="_blank">زيارة الموقع الرسمي لجامعة البلقاء التطبيقية</a></p>
+            
+            <!-- 4. رابط إلى الإيميل الرسمي (مثال) -->
+            <p><a href="mailto:your.name@bau.edu.jo">تواصل معنا عبر البريد الإلكتروني الرسمي</a></p>
+            
+            <!-- 5. رابط إلى صفحة ويب ثانية -->
+            <p><a href="faculty-details.html">معرفة المزيد عن كلية الهندسة التكنولوجية</a></p>
+        </div>
+    </div>
+
+</body>
+</html>

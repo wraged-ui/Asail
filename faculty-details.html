@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كلية الهندسة التكنولوجية - جامعة البلقاء</title>
+    <style>
+        /* إعادة استخدام نفس تنسيق الصفحة الرئيسية للحفاظ على التناسق */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+            background-color: #f4f4f4;
+            position: relative;
+        }
+
+        /* إضافة خلفية العلامة المائية (شعار الجامعة) */
+        body::before {
+            content: "";
+            background-image: url('bau-logo.png');
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-attachment: fixed;
+            background-size: 50%;
+            opacity: 0.08;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            direction: rtl;
+            text-align: right;
+        }
+
+        h1 {
+            color: #003366;
+            border-bottom: 3px solid #f0ad4e;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #444;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: #003366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-link:hover {
+            background-color: #f0ad4e;
+            color: #003366;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>كلية الهندسة التكنولوجية</h1>
+        <p>
+            تعد كلية الهندسة التكنولوجية من أبرز كليات جامعة البلقاء التطبيقية، حيث تهدف إلى توفير تعليم هندسي متقدم يركز على الجانب التطبيقي والمهني. تمنح الكلية طلابها المعرفة النظرية والمهارات العملية التي تمكنهم من الابتكار والإبداع في مختلف مجالات الهندسة.
+        </p>
+        <p>
+            تشمل برامج الكلية تخصصات حيوية مثل الهندسة الكهربائية، الهندسة الميكانيكية، الهندسة المدنية، وهندسة الحاسوب، مما يضمن تخريج مهندسين مؤهلين قادرين على المساهمة بفعالية في مشاريع التنمية الوطنية والدولية.
+        </p>
+        <p>
+            تلتزم الكلية بالحفاظ على جودة برامجها الأكاديمية من خلال التحديث المستوى للمناهج وتوفير مختبرات مجهزة بأحدث التقنيات، بالتعاون الوثيق مع القطاع الصناعي لضمان تلبية متطلبات سوق العمل.
+        </p>
+        
+        <!-- رابط للعودة إلى الصفحة الرئيسية -->
+        <a href="index.html" class="back-link">العودة إلى الصفحة الرئيسية</a>
+    </div>
+
+</body>
+</html>
